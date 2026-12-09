@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 182,
-    "timeDay": 142,
-    "timeWeek": 147,
-    "timeMonth": 182,
-    "timeYear": 182,
+    "time": 181,
+    "timeDay": 155,
+    "timeWeek": 154,
+    "timeMonth": 181,
+    "timeYear": 181,
     "dailyMinutesDown": {}
   },
   {
@@ -22,18 +22,20 @@
     "url": "https://n8n.skarkymedia.se/healthz",
     "icon": "https://icons.duckduckgo.com/ip3/n8n.skarkymedia.se.ico",
     "slug": "n8n",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 632,
-    "timeDay": 648,
-    "timeWeek": 599,
-    "timeMonth": 632,
-    "timeYear": 632,
-    "dailyMinutesDown": {}
+    "time": 627,
+    "timeDay": 592,
+    "timeWeek": 601,
+    "timeMonth": 627,
+    "timeYear": 627,
+    "dailyMinutesDown": {
+      "2026-12-09": 0
+    }
   },
   {
     "name": "skarkymedia.se",
@@ -46,11 +48,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 274,
-    "timeDay": 174,
-    "timeWeek": 285,
-    "timeMonth": 274,
-    "timeYear": 274,
+    "time": 267,
+    "timeDay": 162,
+    "timeWeek": 280,
+    "timeMonth": 267,
+    "timeYear": 267,
     "dailyMinutesDown": {}
   }
 ]
