@@ -1,7 +1,7 @@
 url: https://n8n.skarkymedia.se/healthz
-status: down
-code: 502
-responseTime: 238
-lastUpdated: 2026-12-11T00:30:53.069Z
+status: up
+code: 200
+responseTime: 606
+lastUpdated: 2026-12-11T11:52:19.958Z
 startTime: 2026-11-23T05:35:27.747Z
 generator: Upptime <https://github.com/upptime/upptime>
